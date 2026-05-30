@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ORAVAI - شكراً</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Libre Bodoni', serif; background: #f9f4f3; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 2rem; }
+    .card { background: #fff; padding: 4rem; border-radius: 16px; text-align: center; max-width: 50rem; box-shadow: 0 10px 40px rgba(0,0,0,0.08); }
+    .check { font-size: 6rem; color: #4caf50; margin-bottom: 2rem; }
+    h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+    p { font-size: 1.6rem; color: #555; margin-bottom: 2rem; line-height: 1.8; }
+    .btn { display: inline-block; background: #d7a7a0; color: #fff; padding: 1.5rem 4rem; border-radius: 15px; text-decoration: none; font-size: 1.8rem; font-weight: 700; border: none; cursor: pointer; }
+    .btn:hover { background: #c49088; }
+    .order-info { background: #f9f9f9; padding: 2rem; border-radius: 12px; margin-bottom: 2rem; font-size: 1.4rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="check">✓</div>
+    <h1 id="thankYouTitle">شكراً لطلبك! 🎉</h1>
+    <div class="order-info" id="orderInfo">
+      <p id="orderConfirmed">تم تأكيد طلبك بنجاح. سنقوم بالتواصل معك قريباً لتأكيد التفاصيل.</p>
+    </div>
+    <p id="orderEmail">سيصلك إيميل تأكيد على بريدك الإلكتروني مع تفاصيل الطلب.</p>
+    <a href="/" class="btn" id="continueShopping">العودة للتسوق</a>
+  </div>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const lang = params.get('lang') || 'ar';
+
+    if (lang === 'en') {
+      document.documentElement.lang = 'en';
+      document.documentElement.dir = 'ltr';
+      document.getElementById('thankYouTitle').textContent = 'Thank You for Your Order! 🎉';
+      document.getElementById('orderConfirmed').textContent = 'Your order has been confirmed. We will contact you soon to confirm the details.';
+      document.getElementById('orderEmail').textContent = 'You will receive a confirmation email with your order details.';
+      document.getElementById('continueShopping').textContent = 'Continue Shopping';
+    }
+  </script>
+</body>
+</html>
