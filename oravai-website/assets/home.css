@@ -117,17 +117,114 @@
 .oravai-hero-mosaic {
   position: relative;
   display: grid;
-  grid-template-columns: 1.12fr 0.95fr 0.95fr 1.12fr;
-  height: min(52rem, 42vw);
-  min-height: 32rem;
+  grid-template-columns: 1.05fr 0.82fr 1.18fr;
+  min-height: 58rem;
   overflow: hidden;
   direction: ltr;
-  background: #f4e4df;
+  background:
+    radial-gradient(circle at 19% 22%, rgba(255,255,255,0.82), transparent 28rem),
+    linear-gradient(135deg, #f8e4df 0%, #d9a19b 52%, #bf756f 100%);
 }
 
 .oravai-mosaic-panel { position: relative; overflow: hidden; background: #f4e4df; }
 .oravai-mosaic-panel img { width: 100%; height: 100%; object-fit: cover; }
-.oravai-panel-pack img, .oravai-panel-mask img, .oravai-panel-use img { object-position: center; }
+.oravai-panel-mask img { object-position: center; }
+
+.oravai-hero-text-panel {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(3.6rem, 5vw, 7.2rem);
+  background:
+    linear-gradient(270deg, rgba(255,250,247,0.98), rgba(255,250,247,0.9) 78%, rgba(255,250,247,0.38));
+  color: var(--ink);
+  direction: rtl;
+  text-align: right;
+}
+
+.oravai-hero-kicker {
+  margin: 0 0 1.2rem;
+  color: #9e5e58;
+  font-size: clamp(1rem, 0.78vw, 1.2rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.oravai-hero-text-panel h1 {
+  margin: 0;
+  max-width: 48rem;
+  font-size: clamp(2.6rem, 3.1vw, 4.9rem);
+  line-height: 1.35;
+  letter-spacing: -0.045em;
+  font-weight: 700;
+  color: #211616;
+}
+
+.oravai-hero-description {
+  margin: 1.6rem 0 2.4rem;
+  max-width: 44rem;
+  color: #6b4d49;
+  font-size: clamp(1.25rem, 1vw, 1.55rem);
+  line-height: 1.95;
+}
+
+.oravai-hero-text-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 4.4rem;
+  padding: 0 2.8rem;
+  border: 1px solid #8f4b45;
+  background: #251616;
+  color: #fff !important;
+  font-size: 1.2rem;
+  font-weight: 700;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.oravai-hero-text-button:hover {
+  transform: translateY(-2px);
+  background: #8f4b45;
+}
+
+.oravai-panel-pack {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255,255,255,0.9) 0 18%, rgba(255,255,255,0.26) 19% 36%, transparent 37%),
+    linear-gradient(145deg, #c9827c 0%, #dfada8 46%, #f1d5cf 100%);
+}
+
+.oravai-panel-pack::before {
+  content: '';
+  position: absolute;
+  inset: 8% 10%;
+  border: 1px solid rgba(255,255,255,0.48);
+  pointer-events: none;
+}
+
+.oravai-panel-pack::after {
+  content: '';
+  position: absolute;
+  inset: auto 12% 9% 12%;
+  height: 10rem;
+  background: radial-gradient(ellipse at center, rgba(72,35,31,0.22), transparent 68%);
+  filter: blur(10px);
+}
+
+.oravai-panel-pack img {
+  position: relative;
+  z-index: 1;
+  width: min(70%, 34rem);
+  height: auto;
+  max-height: 82%;
+  object-fit: contain;
+  filter: drop-shadow(0 3rem 3rem rgba(77, 35, 31, 0.22));
+}
 
 .oravai-hero-button {
   position: absolute;
@@ -292,7 +389,10 @@
   .oravai-header-icons { gap: 1.1rem; }
   .oravai-brand { font-size: 2.4rem; }
   .oravai-hero-mosaic { grid-template-columns: 1fr 1fr; height: auto; min-height: 0; }
-  .oravai-mosaic-panel { height: 28rem; }
+  .oravai-hero-text-panel { grid-column: 1 / -1; min-height: 30rem; }
+  .oravai-mosaic-panel { height: 30rem; }
+  .oravai-panel-pack { height: 30rem; }
+  .oravai-panel-pack img { width: min(52%, 28rem); }
   .oravai-hero-button { bottom: 3rem; }
   .oravai-featured-product { min-height: 38rem; padding-top: 5rem; }
 }
@@ -305,8 +405,13 @@
   .oravai-brand { order: 2; justify-self: end; font-size: 2.2rem; }
   .oravai-lang-toggle { display: none; }
   .oravai-hero-mosaic { grid-template-columns: 1fr; }
+  .oravai-hero-text-panel { min-height: 34rem; padding: 3.2rem 2rem; }
+  .oravai-hero-text-panel h1 { font-size: 2.8rem; line-height: 1.45; }
+  .oravai-hero-description { font-size: 1.3rem; line-height: 1.9; }
   .oravai-mosaic-panel { height: 24rem; }
-  .oravai-panel-pack, .oravai-panel-use { display: none; }
+  .oravai-panel-pack { display: grid; height: 30rem; }
+  .oravai-panel-mask { display: none; }
+  .oravai-panel-pack img { width: min(68%, 26rem); }
   .oravai-hero-button { bottom: 2rem; }
   .oravai-featured-product { min-height: 34rem; }
 }

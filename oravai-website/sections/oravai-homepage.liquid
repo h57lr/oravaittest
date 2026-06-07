@@ -58,20 +58,19 @@
   </header>
 
   <main class="oravai-main">
-    <section class="oravai-hero-mosaic" aria-label="Oravai collagen mask">
-      <div class="oravai-mosaic-panel oravai-panel-face">
-        <img src="{{ 'product-5.jpg' | asset_url }}" alt="بشرة مشرقة بعد استخدام قناع الكولاجين" width="900" height="900" loading="eager">
-      </div>
+    <section class="oravai-hero-mosaic oravai-hero-mosaic--editorial" aria-label="Oravai collagen mask">
       <div class="oravai-mosaic-panel oravai-panel-pack">
         <img src="{{ 'product-main.jpg' | asset_url }}" alt="عبوة قناع أورافاي بالكولاجين" width="900" height="900" loading="eager">
       </div>
       <div class="oravai-mosaic-panel oravai-panel-mask">
         <img src="{{ 'product-6.jpg' | asset_url }}" alt="قناع كولاجين هيدروجيل على الوجه" width="900" height="900" loading="eager">
       </div>
-      <div class="oravai-mosaic-panel oravai-panel-use">
-        <img src="{{ 'product-7.png' | asset_url }}" alt="استخدام قناع أورافاي للعناية بالبشرة" width="900" height="900" loading="eager">
+      <div class="oravai-hero-text-panel">
+        <p class="oravai-hero-kicker">{{ section.settings.hero_kicker }}</p>
+        <h1>{{ section.settings.hero_title }}</h1>
+        <p class="oravai-hero-description">{{ section.settings.hero_description }}</p>
+        <a class="oravai-hero-text-button" href="{{ product_url }}">{{ section.settings.hero_button }}</a>
       </div>
-      <a class="oravai-hero-button" href="{{ product_url }}">{{ section.settings.hero_button }}</a>
     </section>
 
     <section class="oravai-featured-product" aria-labelledby="oravai-featured-title">
@@ -123,6 +122,9 @@
     { "type": "product", "id": "product", "label": "Featured product" },
     { "type": "text", "id": "announcement", "label": "Announcement", "default": "توصيل مجاني اليوم فقط 🚨" },
     { "type": "text", "id": "logo_text", "label": "Logo text", "default": "Oravai" },
+    { "type": "text", "id": "hero_kicker", "label": "Hero kicker", "default": "Korean Collagen Night Mask" },
+    { "type": "text", "id": "hero_title", "label": "Hero title", "default": "استيقظي ببشرة ممتلئة، ناعمة ومضيئة من أول ليلة" },
+    { "type": "textarea", "id": "hero_description", "label": "Hero description", "default": "قناع هيدروجيل غني بالكولاجين يثبت أثناء النوم ويطلق الترطيب تدريجياً ليمنح بشرتك مظهراً زجاجياً صحياً بدون خطوات معقدة." },
     { "type": "text", "id": "hero_button", "label": "Hero button", "default": "تسوق الآن" },
     { "type": "text", "id": "product_title", "label": "Product title override", "default": "قناع الكولاجين الكوري الليلي" },
     { "type": "text", "id": "price", "label": "Price override", "default": "JOD 9.990" },
