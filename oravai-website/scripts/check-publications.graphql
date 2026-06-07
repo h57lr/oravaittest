@@ -1,0 +1,22 @@
+query {
+  publications(first: 20) {
+    nodes {
+      id
+      name
+    }
+  }
+  product(id: "gid://shopify/Product/8718413496399") {
+    id
+    title
+    publishedAt
+    resourcePublications(first: 20) {
+      nodes {
+        publication {
+          id
+          name
+        }
+        isPublished
+      }
+    }
+  }
+}

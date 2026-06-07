@@ -1,0 +1,20 @@
+<!doctype html>
+<html class="js" lang="{{ request.locale.iso_code | default: 'ar' }}" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#d7a7a0">
+  <title>{{ page_title | default: shop.name }}</title>
+  <meta name="description" content="{{ page_description | default: 'ORAVAI - Korean Collagen Night Mask - قناع الكولاجين الكوري الليلي' | escape }}">
+  <link rel="icon" type="image/png" href="{{ 'favicon.png' | asset_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  {{ 'style.css' | asset_url | stylesheet_tag }}
+  {{ content_for_header }}
+</head>
+<body>
+  {{ content_for_layout }}
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "oravai_product": {
+      "type": "oravai-home",
+      "settings": {}
+    }
+  },
+  "order": [
+    "oravai_product"
+  ]
+}

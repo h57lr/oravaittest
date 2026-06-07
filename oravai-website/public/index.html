@@ -1,605 +1,103 @@
 <!DOCTYPE html>
-<html class="js" lang="ar" dir="rtl">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#d7a7a0">
-  <title data-i18n="site_title">ORAVAI</title>
-  <meta name="description" content="ORAVAI - Korean Collagen Night Mask - قناع الكولاجين الكوري الليلي">
+  <meta name="theme-color" content="#d6a19b">
+  <title>ORAVAI</title>
+  <meta name="description" content="ORAVAI - قناع الكولاجين الكوري الليلي">
   <meta property="og:title" content="ORAVAI">
-  <meta property="og:description" content="Oravai - Korean Collagen Night Mask - ترطيب عميق وفوري">
+  <meta property="og:description" content="قناع الكولاجين الكوري الليلي من أورافاي">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oravai.com">
   <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/home.css">
 </head>
 <body>
-  <div class="announcement-bar" data-i18n="announcement">توصيل مجاني اليوم فقط 🚨</div>
+  <div class="announcement">توصيل مجاني اليوم فقط 🚨</div>
 
-  <header class="header">
-    <div class="header-top">
-      <div class="header-inner">
-        <div class="header-left">
-          <div class="language-selector">
-            <button class="lang-btn active" data-lang="ar">العربية</button>
-            <span class="lang-divider">|</span>
-            <button class="lang-btn" data-lang="en">English</button>
-          </div>
-        </div>
-        <div class="header-center">
-          <a href="/" class="logo">ORAVAI</a>
-        </div>
-        <div class="header-right">
-          <a href="#" class="cart-icon" id="cartToggle">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-            <span class="cart-count" id="cartCount">0</span>
-          </a>
-        </div>
-      </div>
+  <header class="site-header" aria-label="Header">
+    <div class="header-icons" aria-label="Quick links">
+      <a href="/product.html" aria-label="Cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+      </a>
+      <a href="/product.html" aria-label="Account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="/product.html" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </a>
+      <button class="lang-toggle" type="button">العربية</button>
     </div>
+
+    <a class="brand" href="/" aria-label="ORAVAI homepage">Oravai</a>
+
+    <div class="header-spacer"></div>
   </header>
 
-  <main id="MainContent">
-    <section class="hero">
-      <div class="hero-content">
-        <div class="hero-text">
-          <p class="hero-tagline" data-i18n="hero_tagline">السرّ الكوري لبشرة متوهّجة من أول استخدام</p>
-          <h1 class="hero-title" data-i18n="hero_title">قناع الكولاجين الليلي لبشرة زجاجية عند الاستيقاظ</h1>
-          <p class="hero-subtitle" data-i18n="hero_subtitle">ماسك هيدروجيل غني بالكولاجين يثبت أثناء النوم، يطلق السيروم تدريجياً، ويمنح البشرة ترطيباً عميقاً وملمساً أنعم من أول ليلة.</p>
-          <div class="hero-price">
-            <span class="price-sale" data-i18n="price_sale">9.990 JD</span>
-            <span class="price-compare" data-i18n="price_compare">14.990 JD</span>
-          </div>
-          <div class="hero-rating">
-            <div class="stars">★★★★★</div>
-            <span class="rating-text" data-i18n="rating_text">(1349 تقييم)</span>
-          </div>
-          <div class="hero-badges">
-            <span class="badge" data-i18n="badge_organic">هيدروجيل كوري</span>
-            <span class="badge" data-i18n="badge_vegan">كولاجين + هيالورونيك</span>
-            <span class="badge" data-i18n="badge_cruelty">مناسب للبشرة الحساسة</span>
-            <span class="badge" data-i18n="badge_sulfate">خالٍ من الكبريتات</span>
-            <span class="badge" data-i18n="badge_paraben">خالٍ من البارابين</span>
-            <span class="badge" data-i18n="badge_lab">مختبر ومجرب</span>
-          </div>
-          <div class="hero-cta">
-            <button class="btn-primary btn-buy" id="buyNowBtn" data-i18n="buy_now">اطلبي الآن</button>
-            <p class="cta-note" data-i18n="cta_note">الدفع عند الاستلام + توصيل مجاني اليوم</p>
-          </div>
-          <div class="hero-features">
-            <div class="hero-feature">
-              <span class="feature-icon">🚚</span>
-              <span data-i18n="free_shipping">توصيل مجاني لكل المحافظات</span>
-            </div>
-            <div class="hero-feature">
-              <span class="feature-icon">💳</span>
-              <span data-i18n="cod">الدفع عند الاستلام</span>
-            </div>
-            <div class="hero-feature">
-              <span class="feature-icon">👁️</span>
-              <span data-i18n="preview">معاينة قبل الاستلام</span>
-            </div>
-          </div>
-        </div>
-        <div class="hero-image">
-          <div class="product-image-wrapper">
-            <img src="/images/product-main.jpg" alt="Oravai Collagen Mask" class="product-main-img" id="mainProductImage">
-            <div class="sale-badge" data-i18n="sale">عرض اليوم</div>
-          </div>
-          <div class="product-thumbnails">
-            <img src="/images/product-main.jpg" alt="Oravai Collagen Mask" class="thumb active" data-src="/images/product-main.jpg">
-            <img src="/images/product-2.png" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-2.png">
-            <img src="/images/product-3.png" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-3.png">
-            <img src="/images/product-4.png" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-4.png">
-            <img src="/images/product-5.jpg" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-5.jpg">
-            <img src="/images/product-6.jpg" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-6.jpg">
-            <img src="/images/product-7.png" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-7.png">
-            <img src="/images/product-8.png" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-8.png">
-            <img src="/images/product-9.png" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-9.png">
-            <img src="/images/product-10.png" alt="Oravai Collagen Mask" class="thumb" data-src="/images/product-10.png">
-          </div>
-        </div>
+  <main>
+    <section class="hero-mosaic" aria-label="Oravai collagen mask">
+      <div class="mosaic-panel panel-face">
+        <img src="/images/product-5.jpg" alt="بشرة مشرقة بعد استخدام قناع الكولاجين">
       </div>
+      <div class="mosaic-panel panel-pack">
+        <img src="/images/product-main.jpg" alt="عبوة قناع أورافاي بالكولاجين">
+      </div>
+      <div class="mosaic-panel panel-mask">
+        <img src="/images/product-6.jpg" alt="قناع كولاجين هيدروجيل على الوجه">
+      </div>
+      <div class="mosaic-panel panel-use">
+        <img src="/images/product-7.png" alt="استخدام قناع أورافاي للعناية بالبشرة">
+      </div>
+      <a class="hero-button" href="/product.html">تسوق الآن</a>
     </section>
 
-    <section class="trust-strip" aria-label="Oravai guarantees">
-      <div class="container trust-grid">
-        <div data-i18n="trust_1">توصيل مجاني لكل المحافظات</div>
-        <div data-i18n="trust_2">دفع عند الاستلام</div>
-        <div data-i18n="trust_3">معاينة قبل الاستلام</div>
-        <div data-i18n="trust_4">عرض محدود: 9.990 JD</div>
-      </div>
+    <section class="featured-product" aria-labelledby="featured-title">
+      <a class="product-card" href="/product.html" aria-label="قناع الكولاجين الكوري الليلي">
+        <div class="product-image-wrap">
+          <img src="/images/product-main.jpg" alt="قناع الكولاجين الكوري الليلي من أورافاي">
+          <span class="sale-pill">توفير</span>
+        </div>
+        <h1 id="featured-title">قناع الكولاجين الكوري الليلي</h1>
+        <div class="rating" aria-label="5 stars">
+          <span class="reviews">(100)</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <div class="price">
+          <span class="current">JOD 9.990</span>
+          <span class="compare">JOD 14.990</span>
+        </div>
+      </a>
     </section>
 
-    <section class="highlights">
-      <div class="container">
-        <div class="highlights-grid">
-          <div class="highlight-item">
-            <div class="highlight-icon">✨</div>
-            <p data-i18n="highlight_1">نتيجة ملموسة من أول استخدام، بشرة أكثر نعومة وامتلاء خلال ساعات</p>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-icon">🔄</div>
-            <p data-i18n="highlight_2">يلتصق بالبشرة دون انزلاق ويذوب تدريجياً</p>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-icon">💪</div>
-            <p data-i18n="highlight_3">يساعد على شدّ البشرة وتقليل مظهر الخطوط الدقيقة</p>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-icon">🌟</div>
-            <p data-i18n="highlight_4">بشرة مشرقة وملساء من أول ليلة</p>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-icon">🌿</div>
-            <p data-i18n="highlight_5">مناسب للبشرة الحساسة</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="videos-section">
-      <div class="container">
-        <div class="videos-grid">
-          <div class="video-item">
-            <video controls loop muted autoplay playsinline poster="/images/product-main.jpg">
-              <source src="/videos/video-1.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="video-item">
-            <video controls loop muted autoplay playsinline poster="/images/product-2.png">
-              <source src="/videos/video-2.mp4" type="video/mp4">
-            </video>
-          </div>
-          <div class="video-item">
-            <video controls loop muted autoplay playsinline poster="/images/product-3.png">
-              <source src="/videos/video-3.mp4" type="video/mp4">
-            </video>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="testimonial">
-      <div class="container">
-        <div class="testimonial-card">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text" data-i18n="testimonial_text">"عنجد قناع رهيب! صحّيت ووجهي أطرى وأنعم وفيه لمعة حلوة. رطّب بشرتي بدون ما يترك أي لزوجة، وثبت مكانه طول الليل. بنصح فيه!"</p>
-          <p class="testimonial-author" data-i18n="testimonial_author">— راما م.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="reviews-section" id="reviews">
-      <div class="container">
-        <div class="reviews-summary">
-          <div class="reviews-write">
-            <p data-i18n="reviews_share">شاركِ تجربتك</p>
-            <div class="reviews-stars">★★★★★</div>
-            <a href="#" class="reviews-write-link" data-i18n="reviews_write">اكتبي مراجعة</a>
-          </div>
-          <div class="reviews-bars" aria-label="Review rating distribution">
-            <div class="review-bar-row"><span>(91)</span><div class="review-bar-track"><div class="review-bar-fill" style="width: 91%"></div></div><span>5★</span></div>
-            <div class="review-bar-row"><span>(8)</span><div class="review-bar-track"><div class="review-bar-fill" style="width: 8%"></div></div><span>4★</span></div>
-            <div class="review-bar-row"><span>(1)</span><div class="review-bar-track"><div class="review-bar-fill" style="width: 1%"></div></div><span>3★</span></div>
-            <div class="review-bar-row"><span>(0)</span><div class="review-bar-track"><div class="review-bar-fill" style="width: 0%"></div></div><span>2★</span></div>
-            <div class="review-bar-row"><span>(0)</span><div class="review-bar-track"><div class="review-bar-fill" style="width: 0%"></div></div><span>1★</span></div>
-          </div>
-          <div class="reviews-score">
-            <strong>4.9</strong>
-            <div class="reviews-stars">★★★★★</div>
-            <p data-i18n="reviews_count">100 المراجعات</p>
-          </div>
-        </div>
-
-        <div class="reviews-grid">
-          <article class="review-card review-photo-card">
-            <img src="/images/product-5.jpg" alt="Customer wearing Oravai collagen mask">
-            <div class="review-card-body">
-              <h3 data-i18n="review_1_name">سوار م.</h3>
-              <div class="reviews-stars">★★★★★</div>
-              <p data-i18n="review_1_text">لما شلته حسيت النعمة اللي تركها.</p>
-            </div>
-          </article>
-          <article class="review-card review-photo-card tall">
-            <img src="/images/product-6.jpg" alt="Customer review with Oravai collagen mask">
-            <div class="review-card-body">
-              <h3 data-i18n="review_2_name">رنا ك.</h3>
-              <div class="reviews-stars">★★★★★</div>
-              <p data-i18n="review_2_text">كثير لطيف عالبشرة.</p>
-            </div>
-          </article>
-          <article class="review-card review-photo-card">
-            <img src="/images/product-7.png" alt="Customer using Oravai collagen mask">
-            <div class="review-card-body">
-              <h3 data-i18n="review_3_name">رشا خ.</h3>
-              <div class="reviews-stars">★★★★★</div>
-              <p data-i18n="review_3_text">بيستعمله مرتين بالأسبوع مناسب إلي.</p>
-            </div>
-          </article>
-          <article class="review-card review-photo-card">
-            <img src="/images/product-8.png" alt="Customer holding Oravai collagen mask box">
-            <div class="review-card-body">
-              <h3 data-i18n="review_4_name">إيمان ذ.</h3>
-              <div class="reviews-stars">★★★★★</div>
-              <p data-i18n="review_4_text">مناسب للصيف والمشاوير.</p>
-            </div>
-          </article>
-          <div class="reviews-list">
-            <article class="review-card compact-review">
-              <h3 data-i18n="review_5_name">ولاء د.</h3>
-              <div class="reviews-stars">★★★★★</div>
-              <p data-i18n="review_5_text">الماسك الوحيد اللي ما حسسني إنه بخنق البشرة.</p>
-            </article>
-            <article class="review-card compact-review">
-              <h3 data-i18n="review_6_name">أروى ك.</h3>
-              <div class="reviews-stars">★★★★★</div>
-              <p data-i18n="review_6_text">كثير بشرتي اتحسنت بعده.</p>
-            </article>
-            <article class="review-card compact-review">
-              <h3 data-i18n="review_7_name">فرح س.</h3>
-              <div class="reviews-stars">★★★★★</div>
-              <p data-i18n="review_7_text">بحسه بسير البشرة بطريقة حلوة.</p>
-            </article>
-            <article class="review-card compact-review">
-              <h3 data-i18n="review_8_name">أنسام ر.</h3>
-              <div class="reviews-stars">★★★★☆</div>
-              <p data-i18n="review_8_text">نعومة غير عن كل شي جربته.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="description">
-      <div class="container">
-        <div class="desc-block">
-          <h2 data-i18n="desc_title_1">"قناع يغيّر بشرتِك من أول ليلة."</h2>
-          <p data-i18n="desc_1">اكتشفي سرّ الإشراقة الليليّة مع قناع أورافاي الهيدروجيل بالكولاجين. تم تصميم القناع ليُطلق السيروم تدريجياً أثناء النوم – بدون أي جهد، بدون خطوات طويلة، وبدون فوضى. جرعة عناية كورية مركّزة تمنح بشرتك ترطيباً عميقاً ونعومة واضحة بمجرد الاستيقاظ.</p>
-        </div>
-        <div class="desc-img">
-          <img src="/images/product-5.jpg" alt="Collagen Mask Result">
-        </div>
-        <div class="desc-block">
-          <h2 data-i18n="desc_title_2">"…وأحلى جزء؟ بتصحي ووجهِك مشرق!"</h2>
-          <p data-i18n="desc_2">تخيّلي الإحساس لما تطلعي من البيت وثقتك أعلى؛ ملامحك أنعم، الخطوط أخف، والبشرة فيها لمعة صحية Glass-Skin تلفت النظر. قناع أورافاي بيساعد بشرتك تستعيد توازنها وتنور بدون فلتر.</p>
-        </div>
-        <div class="desc-img">
-          <img src="/images/product-6.jpg" alt="Collagen Mask Glow">
-        </div>
-        <div class="desc-block">
-          <h2 data-i18n="desc_title_3">"العناية الليليّة ما عمرها كانت أسهل."</h2>
-          <p data-i18n="desc_3">قناع أورافاي الكوري مصمّم ليعطي نتيجته وأنتِ نايمة. الهيدروجيل بيثبت مكانه، يذوب ببطء، ويغذّي بشرتك بتركيبة كولاجين فعّالة تحبس الرطوبة وتمنحك بشرة مرتاحة وناعمة بالصباح. نتيجة فورية… بدون تعقيد.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="stats">
-      <div class="container">
-        <div class="stats-grid">
-          <div class="stat-item">
-            <div class="stat-number">97%</div>
-            <p data-i18n="stat_1">لاحظوا فرقاً واضحاً في امتلاء البشرة وترطيبها العميق بعد ليلة واحدة فقط من الاستخدام.</p>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number">94%</div>
-            <p data-i18n="stat_2">قالوا إن القناع ساعد في تقليل مظهر الخطوط الدقيقة ومنح البشرة ملمس مشدود وأكثر نعومة.</p>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number">89%</div>
-            <p data-i18n="stat_3">أكدوا أن القناع مناسب للبشرة الحساسة ولا يسبب أي تهيّج أو إحمرار.</p>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number">92%</div>
-            <p data-i18n="stat_4">شعروا بتفتيح فوري ونضارة بفضل تركيبة الهيدروجيل التي تطلق السيروم تدريجياً طوال الليل.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="benefits">
-      <div class="container">
-        <h2 class="section-title" data-i18n="benefits_title">الفوائد</h2>
-        <div class="benefits-grid">
-          <div class="benefit-card">
-            <div class="benefit-icon">💧</div>
-            <h3 data-i18n="benefit_1_title">ترطيب عميق وفوري</h3>
-            <p data-i18n="benefit_1_desc">يساعد البشرة على الاحتفاظ بالرطوبة ويمنحها مظهراً أكثر امتلاءً وانتعاشاً.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">⬆️</div>
-            <h3 data-i18n="benefit_2_title">شدّ وتحسين المرونة</h3>
-            <p data-i18n="benefit_2_desc">بفضل مزيج الكولاجين الذي يساعد على تقليل مظهر الخطوط الدقيقة.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">☀️</div>
-            <h3 data-i18n="benefit_3_title">تفتيح وتوحيد لون البشرة</h3>
-            <p data-i18n="benefit_3_desc">لظهور أكثر إشراقة ونضارة.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">🌸</div>
-            <h3 data-i18n="benefit_4_title">ملمس أنعم وبشرة أكثر نعومة</h3>
-            <p data-i18n="benefit_4_desc">بفضل التركيبة المشبّعة بالسيروم المرطّب.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">🌱</div>
-            <h3 data-i18n="benefit_5_title">مناسب للبشرة الحساسة والجافة</h3>
-            <p data-i18n="benefit_5_desc">خالٍ من العطور القوية والكحول — لطيف على البشرة ومناسب للاستخدام المتكرر.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ingredients">
-      <div class="container">
-        <h2 class="section-title" data-i18n="ingredients_title">المكوّنات</h2>
-        <div class="ingredients-list">
-          <div class="ingredient-item">
-            <span class="ingredient-name" data-i18n="ingredient_1_name">Hydrogel Base</span>
-            <span class="ingredient-desc" data-i18n="ingredient_1_desc">هيدروجيل مرطّب لالتصاق أفضل وامتصاص تدريجي للسيروم</span>
-          </div>
-          <div class="ingredient-item">
-            <span class="ingredient-name" data-i18n="ingredient_2_name">Collagen</span>
-            <span class="ingredient-desc" data-i18n="ingredient_2_desc">كولاجين فعّال لدعم مرونة البشرة وتحسين مظهر الخطوط</span>
-          </div>
-          <div class="ingredient-item">
-            <span class="ingredient-name" data-i18n="ingredient_3_name">Hyaluronic Acid</span>
-            <span class="ingredient-desc" data-i18n="ingredient_3_desc">حمض الهيالورونيك لترطيب عميق ونتيجة فورية</span>
-          </div>
-          <div class="ingredient-item">
-            <span class="ingredient-name" data-i18n="ingredient_4_name">Aloe Vera Extract</span>
-            <span class="ingredient-desc" data-i18n="ingredient_4_desc">خلاصة الألوفيرا لتهدئة البشرة وتخفيف الاحمرار</span>
-          </div>
-          <div class="ingredient-item">
-            <span class="ingredient-name" data-i18n="ingredient_5_name">Glycerin</span>
-            <span class="ingredient-desc" data-i18n="ingredient_5_desc">جلسرين للنعومة وموازنة رطوبة البشرة</span>
-          </div>
-          <div class="ingredient-item">
-            <span class="ingredient-name" data-i18n="ingredient_6_name">Moisturizing & Soothing Complex</span>
-            <span class="ingredient-desc" data-i18n="ingredient_6_desc">لمنح البشرة لمسة ناعمة ومشرقة</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="how-to-use">
-      <div class="container">
-        <h2 class="section-title" data-i18n="howto_title">طريقة الاستخدام</h2>
-        <div class="steps">
-          <div class="step">
-            <div class="step-number">1</div>
-            <p data-i18n="howto_1">نظّفي بشرتك جيداً وتأكدّي إنها جافة قبل وضع القناع.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">2</div>
-            <p data-i18n="howto_2">افتحي العبوة بلطف ثم ضعي قناع الهيدروجيل على وجهك واضبطيه ليتناسب مع ملامحك.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">3</div>
-            <p data-i18n="howto_3">اتركيه طوال الليل — القناع مصمّم ليذوب تدريجياً ويُطلق السيروم ببطء.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">4</div>
-            <p data-i18n="howto_4">أزيليه في الصباح ودلّكي بقايا السيروم حتى تمتصّه البشرة بالكامل.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">5</div>
-            <p data-i18n="howto_5">يفضل الاستخدام 2–3 مرات أسبوعياً للحصول على أفضل النتائج.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="manufacturer-section">
-      <div class="container">
-        <h2 class="section-title" data-i18n="manufacturer_title">تركيبة عناية كورية مصممة لنتيجة واضحة</h2>
-        <p class="manufacturer-desc" data-i18n="manufacturer_desc">يجمع قناع أورافاي بين قاعدة الهيدروجيل، الكولاجين، وحمض الهيالورونيك لالتصاق مريح وامتصاص تدريجي يمنح البشرة ترطيباً ونعومة وإشراقة صباحية.</p>
-        <div class="manufacturer-badges">
-          <div class="manu-badge-col">
-            <div class="manu-badge">
-              <div class="manu-badge-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-              <span data-i18n="badge_organic">Organic</span>
-            </div>
-            <div class="manu-badge">
-              <div class="manu-badge-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
-              <span data-i18n="badge_sulfate">Sulfate-Free</span>
-            </div>
-            <div class="manu-badge">
-              <div class="manu-badge-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg></div>
-              <span data-i18n="badge_paraben">Paraben-Free</span>
-            </div>
-          </div>
-          <div class="manu-badge-col">
-            <div class="manu-badge">
-              <div class="manu-badge-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-              <span data-i18n="badge_vegan">100% Vegan</span>
-            </div>
-            <div class="manu-badge">
-              <div class="manu-badge-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-              <span data-i18n="badge_cruelty">Cruelty Free</span>
-            </div>
-            <div class="manu-badge">
-              <div class="manu-badge-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2"><path d="M9 3h6v5h4l-7 7-7-7h4V3z"/><path d="M9 14v7h6v-7"/></svg></div>
-              <span data-i18n="badge_lab">Lab-Tested</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="comparison">
-      <div class="container">
-        <h2 class="section-title" data-i18n="comparison_title">نحن vs الآخرين</h2>
-        <div class="comparison-table">
-          <div class="comparison-row header-row">
-            <div class="comp-attr"></div>
-            <div class="comp-brand" data-i18n="brand_name">ORAVAI</div>
-            <div class="comp-others" data-i18n="others">المنتجات الأخرى</div>
-          </div>
-          <div class="comparison-row">
-            <div class="comp-attr" data-i18n="comp_1">تركيبة مُغذّية</div>
-            <div class="comp-brand">✓</div>
-            <div class="comp-others">✗</div>
-          </div>
-          <div class="comparison-row">
-            <div class="comp-attr" data-i18n="comp_2">مفعول لمكافحة علامات التقدّم بالعمر</div>
-            <div class="comp-brand">✓</div>
-            <div class="comp-others">✗</div>
-          </div>
-          <div class="comparison-row">
-            <div class="comp-attr" data-i18n="comp_3">تفتيح وإشراقة فورية</div>
-            <div class="comp-brand">✓</div>
-            <div class="comp-others">✗</div>
-          </div>
-          <div class="comparison-row">
-            <div class="comp-attr" data-i18n="comp_4">تركيبة خفيفة غير دهنية</div>
-            <div class="comp-brand">✓</div>
-            <div class="comp-others">✗</div>
-          </div>
-          <div class="comparison-row">
-            <div class="comp-attr" data-i18n="comp_5">تنقية وشدّ المسام</div>
-            <div class="comp-brand">✓</div>
-            <div class="comp-others">✗</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="faq">
-      <div class="container">
-        <h2 class="section-title" data-i18n="faq_title">الأسئلة المتكررة</h2>
-        <div class="faq-list">
-          <div class="faq-item">
-            <div class="faq-question" data-i18n="faq_q1">هل فعلاً ماسك أورافاي بالكولاجين بيعطي نتيجة؟</div>
-            <div class="faq-answer" data-i18n="faq_a1">نعم — وخصوصاً لما يُترك لمدة 2–3 ساعات قبل النوم أو طوال الليل. بتشوفي فرق واضح بالترطيب، النعومة، والـ Glow من أول استخدام.</div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-question" data-i18n="faq_q2">كم مرة لازم أستخدمه؟</div>
-            <div class="faq-answer" data-i18n="faq_a2">الأنسب 2–3 مرات بالأسبوع. وإذا بشرتك جافة أو تعبانة، تقدري تزيدي الاستخدام لأنه لطيف ومناسب للاستخدام المتكرر.</div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-question" data-i18n="faq_q3">هل هو أفضل من أقنعة الكولاجين الثانية؟</div>
-            <div class="faq-answer" data-i18n="faq_a3">بصراحة… نعم. الهيدروجيل داخل الماسك بيسمح بامتصاص أعلى من الماسكات الورقية العادية، والنتيجة بتكون أوضح وأسرع.</div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-question" data-i18n="faq_q4">هل بفيد الخطوط الخفيفة والجفاف؟</div>
-            <div class="faq-answer" data-i18n="faq_a4">أكيد. الماسك بيساعد على: تقليل خطوط الجفاف، تحسين المرونة، ترطيب عميق يعطي مظهر بشرة ممتلئ، إشراقة صباحية أقوى.</div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-question" data-i18n="faq_q5">هل مناسب للبشرة الحساسة؟</div>
-            <div class="faq-answer" data-i18n="faq_a5">نعم، تركيبته خالية من العطور القوية والكحول وبتناسب معظم أنواع البشرة حتى الحساسة منها.</div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-question" data-i18n="faq_q6">هل لازم أغسّل وجهي بعد إزالة الماسك؟</div>
-            <div class="faq-answer" data-i18n="faq_a6">لا. بس دلّكي السيروم الخفيف المتبقي لتمتصّه البشرة بالكامل.</div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-question" data-i18n="faq_q7">هل بقدر أنام وأنا لابسة الماسك؟</div>
-            <div class="faq-answer" data-i18n="faq_a7">إذا بتحبي نتيجة أقوى — نعم. الماسك الهيدروجيل مصمّم إنه يثبت وما يتحرك، ويمدّ بشرتك بالترطيب تدريجياً طول الليل.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-section">
-      <div class="container">
-        <h2 data-i18n="cta_title">رطّبي، شدّي، وامنحي بشرتك إشراقة الصباح… مع قناع أورافاي الليلي بالكولاجين.</h2>
-        <button class="btn-primary btn-buy btn-large" id="buyNowBtn2" data-i18n="buy_now_cta">اطلبي الآن واستفيدي من التوصيل المجاني</button>
-      </div>
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Subscribe to our emails</h2>
+      <form class="newsletter-form">
+        <label class="sr-only" for="email">البريد الإلكتروني</label>
+        <input id="email" type="email" placeholder="بريدك الإلكتروني" required>
+        <button type="submit" aria-label="Subscribe">→</button>
+      </form>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-section">
-          <h3>ORAVAI</h3>
-          <p data-i18n="footer_tagline">العناية الكورية لبشرة متألقة</p>
-        </div>
-        <div class="footer-section">
-          <h4 data-i18n="contact_us">تواصل معنا</h4>
-          <p><a href="https://wa.me/9627XXXXXXXX" target="_blank" data-i18n="chat_whatsapp">واتساب: +962 7X XXX XXXX</a></p>
-        </div>
-        <div class="footer-section">
-          <h4 data-i18n="quick_links">روابط سريعة</h4>
-          <a href="#" data-i18n="privacy">سياسة الخصوصية</a>
-        </div>
-        <div class="footer-section newsletter">
-          <h4 data-i18n="newsletter_title">اشتركي في النشرة البريدية</h4>
-          <form id="newsletterForm">
-            <input type="email" placeholder="بريدك الإلكتروني" required data-i18n-placeholder="email_placeholder">
-            <button type="submit" data-i18n="subscribe">اشتراك</button>
-          </form>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026, ORAVAI</p>
-      </div>
+  <footer class="site-footer">
+    <div class="footer-language">
+      <span>لغة</span>
+      <button type="button">العربية</button>
     </div>
+    <p>© 2026, ORAVAI</p>
   </footer>
 
-  <div class="cart-drawer-overlay" id="cartOverlay"></div>
-  <div class="cart-drawer" id="cartDrawer">
-    <div class="cart-drawer-header">
-      <h3 data-i18n="cart_title">عربة التسوق</h3>
-      <button class="cart-close" id="cartClose">&times;</button>
-    </div>
-    <div class="cart-drawer-items" id="cartItems">
-      <p class="cart-empty" data-i18n="cart_empty">عربة التسوق فارغة</p>
-    </div>
-    <div class="cart-drawer-footer" id="cartFooter" style="display:none">
-      <div class="cart-total">
-        <span data-i18n="total">المجموع</span>
-        <span id="cartTotalPrice">0.000 JD</span>
-      </div>
-      <button class="btn-primary btn-checkout" id="checkoutBtn" data-i18n="checkout">الدفع</button>
-    </div>
-  </div>
-
-  <div class="modal-overlay" id="quantityModal">
-    <div class="modal">
-      <button class="modal-close" id="modalClose">&times;</button>
-      <h2 data-i18n="modal_title">اختاري الكمية</h2>
-      <p class="modal-subtitle" data-i18n="modal_subtitle">كلما زادت الكمية، زادت الخصومات!</p>
-      <div class="quantity-options" id="quantityOptions">
-        <div class="qty-option" data-qty="1" data-price="9.99">
-          <div class="qty-info">
-            <span class="qty-label" data-i18n="qty_1">ماسك واحد</span>
-            <span class="qty-price">9.990 JD</span>
-          </div>
-          <div class="qty-per-item" data-i18n="qty_per_1">9.990 JD للقطعة</div>
-        </div>
-        <div class="qty-option recommended" data-qty="4" data-price="39.96" data-discount="50">
-          <div class="qty-badge" data-i18n="bestseller">الأكثر مبيعاً</div>
-          <div class="qty-info">
-            <span class="qty-label" data-i18n="qty_4">4 ماسكات</span>
-            <span class="qty-price">19.980 JD</span>
-            <span class="qty-original">39.960 JD</span>
-          </div>
-          <div class="qty-per-item" data-i18n="qty_per_4">4.998 JD للقطعة</div>
-          <div class="qty-save" data-i18n="qty_save_4">وفر 20 دينار</div>
-        </div>
-        <div class="qty-option" data-qty="8" data-price="79.92" data-discount="62">
-          <div class="qty-info">
-            <span class="qty-label" data-i18n="qty_8">8 ماسكات</span>
-            <span class="qty-price">29.990 JD</span>
-            <span class="qty-original">79.920 JD</span>
-          </div>
-          <div class="qty-per-item" data-i18n="qty_per_8">3.749 JD للقطعة</div>
-          <div class="qty-save" data-i18n="qty_save_8">وفر 50 دينار</div>
-        </div>
-      </div>
-      <button class="btn-primary" id="addToCartBtn" data-i18n="add_to_cart">أضف إلى السلة</button>
-    </div>
-  </div>
-
-  <script src="https://js.stripe.com/v3/"></script>
-  <script src="/js/i18n.js"></script>
-  <script src="/js/main.js"></script>
-  <script src="/js/checkout.js"></script>
+  <script>
+    document.querySelector('.newsletter-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      alert('تم الاشتراك بنجاح!');
+      event.target.reset();
+    });
+  </script>
 </body>
 </html>

@@ -1,0 +1,8 @@
+node_modules/
+public/
+scripts/
+server.js
+server.log
+server-error.log
+package-lock.json
+package.json

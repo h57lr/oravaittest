@@ -1,0 +1,17 @@
+mutation {
+  publishablePublish(
+    id: "gid://shopify/Product/8718413496399"
+    input: [{ publicationId: "gid://shopify/Publication/170781016143" }]
+  ) {
+    publishable {
+      ... on Product {
+        id
+        title
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{{ 'home.css' | asset_url | stylesheet_tag }}
+
+{% liquid
+  assign featured_product = section.settings.product
+  if featured_product == blank
+    assign featured_product = collections.all.products.first
+  endif
+
+  assign product_url = '#'
+  assign product_title = section.settings.product_title
+  assign product_price = section.settings.price
+  assign compare_price = section.settings.compare_price
+
+  if featured_product != blank
+    assign product_url = featured_product.url
+    if product_title == blank
+      assign product_title = featured_product.title
+    endif
+    if product_price == blank
+      assign product_price = featured_product.price | money
+    endif
+    if compare_price == blank and featured_product.compare_at_price > featured_product.price
+      assign compare_price = featured_product.compare_at_price | money
+    endif
+  endif
+
+  if product_title == blank
+    assign product_title = 'قناع الكولاجين الكوري الليلي'
+  endif
+  if product_price == blank
+    assign product_price = 'JOD 9.990'
+  endif
+  if compare_price == blank
+    assign compare_price = 'JOD 14.990'
+  endif
+%}
+
+<div class="oravai-home" dir="rtl">
+  <div class="oravai-announcement">{{ section.settings.announcement }}</div>
+
+  <header class="oravai-header" aria-label="Header">
+    <nav class="oravai-header-icons" aria-label="Quick links">
+      <a href="{{ routes.cart_url }}" aria-label="Cart" class="oravai-icon-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+      </a>
+      <a href="{{ routes.account_login_url }}" aria-label="Account" class="oravai-icon-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="{{ routes.search_url }}" aria-label="Search" class="oravai-icon-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </a>
+      <button class="oravai-lang-toggle" type="button">العربية</button>
+    </nav>
+
+    <a class="oravai-brand" href="{{ routes.root_url }}" aria-label="{{ shop.name }} homepage">{{ section.settings.logo_text }}</a>
+
+    <div class="oravai-header-spacer"></div>
+  </header>
+
+  <main class="oravai-main">
+    <section class="oravai-hero-mosaic" aria-label="Oravai collagen mask">
+      <div class="oravai-mosaic-panel oravai-panel-face">
+        <img src="{{ 'product-5.jpg' | asset_url }}" alt="بشرة مشرقة بعد استخدام قناع الكولاجين" width="900" height="900" loading="eager">
+      </div>
+      <div class="oravai-mosaic-panel oravai-panel-pack">
+        <img src="{{ 'product-main.jpg' | asset_url }}" alt="عبوة قناع أورافاي بالكولاجين" width="900" height="900" loading="eager">
+      </div>
+      <div class="oravai-mosaic-panel oravai-panel-mask">
+        <img src="{{ 'product-6.jpg' | asset_url }}" alt="قناع كولاجين هيدروجيل على الوجه" width="900" height="900" loading="eager">
+      </div>
+      <div class="oravai-mosaic-panel oravai-panel-use">
+        <img src="{{ 'product-7.png' | asset_url }}" alt="استخدام قناع أورافاي للعناية بالبشرة" width="900" height="900" loading="eager">
+      </div>
+      <a class="oravai-hero-button" href="{{ product_url }}">{{ section.settings.hero_button }}</a>
+    </section>
+
+    <section class="oravai-featured-product" aria-labelledby="oravai-featured-title">
+      <a class="oravai-product-card" href="{{ product_url }}" aria-label="{{ product_title | escape }}">
+        <div class="oravai-product-image-wrap">
+          {% if featured_product.featured_image != blank %}
+            {{ featured_product.featured_image | image_url: width: 520 | image_tag: alt: product_title, loading: 'lazy', widths: '180, 260, 360, 520' }}
+          {% else %}
+            <img src="{{ 'product-main.jpg' | asset_url }}" alt="{{ product_title | escape }}" width="520" height="520" loading="lazy">
+          {% endif %}
+          <span class="oravai-sale-pill">{{ section.settings.sale_badge }}</span>
+        </div>
+        <h1 id="oravai-featured-title">{{ product_title }}</h1>
+        <div class="oravai-rating" aria-label="5 stars">
+          <span class="oravai-reviews">({{ section.settings.review_count }})</span>
+          <span class="oravai-stars">★★★★★</span>
+        </div>
+        <div class="oravai-price">
+          <span class="oravai-current">{{ product_price }}</span>
+          <span class="oravai-compare">{{ compare_price }}</span>
+        </div>
+      </a>
+    </section>
+
+    <section class="oravai-newsletter" aria-labelledby="oravai-newsletter-title">
+      <h2 id="oravai-newsletter-title">{{ section.settings.newsletter_title }}</h2>
+      {% form 'customer', class: 'oravai-newsletter-form' %}
+        <input type="hidden" name="contact[tags]" value="newsletter">
+        <label class="oravai-sr-only" for="NewsletterEmail-{{ section.id }}">{{ section.settings.email_label }}</label>
+        <input id="NewsletterEmail-{{ section.id }}" type="email" name="contact[email]" placeholder="{{ section.settings.email_placeholder }}" required>
+        <button type="submit" aria-label="Subscribe">→</button>
+      {% endform %}
+    </section>
+  </main>
+
+  <footer class="oravai-footer">
+    <div class="oravai-footer-language">
+      <span>لغة</span>
+      <button type="button">العربية</button>
+    </div>
+    <p>© {{ 'now' | date: '%Y' }}, {{ shop.name }}</p>
+  </footer>
+</div>
+
+{% schema %}
+{
+  "name": "Oravai homepage",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Featured product" },
+    { "type": "text", "id": "announcement", "label": "Announcement", "default": "توصيل مجاني اليوم فقط 🚨" },
+    { "type": "text", "id": "logo_text", "label": "Logo text", "default": "Oravai" },
+    { "type": "text", "id": "hero_button", "label": "Hero button", "default": "تسوق الآن" },
+    { "type": "text", "id": "product_title", "label": "Product title override", "default": "قناع الكولاجين الكوري الليلي" },
+    { "type": "text", "id": "price", "label": "Price override", "default": "JOD 9.990" },
+    { "type": "text", "id": "compare_price", "label": "Compare price override", "default": "JOD 14.990" },
+    { "type": "text", "id": "sale_badge", "label": "Sale badge", "default": "توفير" },
+    { "type": "text", "id": "review_count", "label": "Review count", "default": "100" },
+    { "type": "text", "id": "newsletter_title", "label": "Newsletter title", "default": "Subscribe to our emails" },
+    { "type": "text", "id": "email_label", "label": "Email label", "default": "البريد الإلكتروني" },
+    { "type": "text", "id": "email_placeholder", "label": "Email placeholder", "default": "بريدك الإلكتروني" }
+  ],
+  "presets": [{ "name": "Oravai homepage" }]
+}
+{% endschema %}
