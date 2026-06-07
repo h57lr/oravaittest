@@ -92,7 +92,21 @@ img { max-width: 100%; height: auto; display: block; }
 .hero { padding: 7rem 2rem 5rem; overflow: hidden; }
 .hero-content { max-width: var(--page-width); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(34rem, 0.9fr); gap: 7rem; align-items: center; }
 .hero-tagline { display: inline-flex; width: fit-content; background: rgba(183, 111, 103, 0.12); color: var(--color-accent-dark); border: 1px solid rgba(183, 111, 103, 0.18); border-radius: 999px; padding: 0.7rem 1.4rem; font-size: 1.25rem; font-weight: 700; margin-bottom: 1.6rem; }
-.hero-title { font-size: clamp(3.4rem, 5vw, 6.4rem); font-weight: 800; line-height: 1.25; letter-spacing: -0.06em; margin: 0 0 1.5rem; max-width: 74rem; }
+.hero-title {
+  max-width: 76rem;
+  margin: 0 0 1.6rem;
+  font-size: clamp(3.2rem, 5.2vw, 6rem);
+  font-weight: 900;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  color: var(--color-fg);
+  background: linear-gradient(135deg, #251616 8%, var(--color-accent-dark) 58%, #d7a7a0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 1.4rem 3rem rgba(143, 75, 69, 0.12);
+}
 .hero-subtitle { color: var(--color-muted); font-size: 1.7rem; line-height: 2; max-width: 66rem; margin: 0 0 2rem; }
 .hero-price { margin-bottom: 1.5rem; }
 .price-sale { font-size: 2.6rem; font-weight: 800; color: var(--color-accent-dark); }
@@ -311,7 +325,7 @@ img { max-width: 100%; height: auto; display: block; }
 @media (max-width: 768px) {
   .hero { padding-top: 4rem; }
   .hero-content { grid-template-columns: 1fr; gap: 4rem; }
-  .hero-title { font-size: 2.8rem; }
+  .hero-title { font-size: clamp(2.8rem, 9vw, 4.2rem); line-height: 1.22; }
   .hero-subtitle { font-size: 1.5rem; }
   .trust-grid { grid-template-columns: repeat(2, 1fr); }
   .highlights-grid { grid-template-columns: repeat(2, 1fr); }
@@ -360,14 +374,13 @@ img { max-width: 100%; height: auto; display: block; }
   .language-selector { gap: 0; }
   .lang-btn { font-size: 1.1rem; padding: 0.3rem 0.4rem; }
   .hero { padding-inline: 1.4rem; }
-  .hero-title { font-size: 3rem; }
   .trust-grid { grid-template-columns: 1fr; }
   .highlights-grid { grid-template-columns: 1fr; }
   .stats-grid { grid-template-columns: 1fr; }
   .reviews-grid, .reviews-list { grid-template-columns: 1fr; }
   .review-photo-card img, .review-photo-card.tall img { height: auto; }
   .footer-content { grid-template-columns: 1fr; }
-  .hero-title { font-size: 2.4rem; }
+  .hero-title { font-size: clamp(2.55rem, 8.2vw, 3.2rem); }
   .qty-info { flex-wrap: wrap; }
 }
 
